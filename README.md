@@ -1,14 +1,23 @@
-# Pause Menu Blur
+Pause Menu Blur
+===============
 
-A small mod for The Witcher 3 that blurs the background behind
-the pause menu while retaining the game's standard 75% dimming.
+Pause Menu Blur adds a background blur to the pause menu in
+The Witcher 3 and keeps the game's standard 75% dimming.
 
-## Installation
+Installation
+------------
 
-Copy the `mods` folder into your game directory and enable
-**Blur** in the game's graphics settings.
+Copy `mods/modPauseMenuBlur` into the game's `mods` folder. Create the
+`mods` folder if it doesn't exist. Enable **Blur** in the game's
+graphics settings.
 
-## Configuration
+Configuration
+-------------
 
 Edit [pauseMenuBlurSettings.ws](mods/modPauseMenuBlur/content/scripts/local/pauseMenuBlurSettings.ws)
 to adjust the blur intensity. The default is `4.0`.
+
+Uninstallation
+--------------
+
+Close the game and delete `mods/modPauseMenuBlur` from the game folder.
